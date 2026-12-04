@@ -1,7 +1,0 @@
-Coloque aqui as logos dos projetos, com estes nomes:
-  ga-pratas.png
-  edu-ia.png
-  marista-champ-league.png
-(PNG com fundo transparente fica melhor. Se usar SVG ou WebP, ajuste a extensao
- no index-portifolio.html.) Enquanto o arquivo nao existir, o site mostra as
- iniciais (G&A, IA, MCL).

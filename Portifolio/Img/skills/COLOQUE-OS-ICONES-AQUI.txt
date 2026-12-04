@@ -1,3 +1,0 @@
-Opcional: os icones das skills ja carregam da internet (Devicon).
-Se preferir usar arquivos seus, salve aqui (ex.: react.svg) e troque o src
-da <img> da skill no index-portifolio.html para Img/skills/react.svg
